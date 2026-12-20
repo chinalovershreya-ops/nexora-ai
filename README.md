@@ -19,6 +19,10 @@ This project uses Vercel serverless functions, Supabase Auth/Postgres, and the O
 
 For local development, install the Vercel CLI and run `vercel dev` after adding the variables to a local `.env` file. `.env` is ignored by Git. Do not commit keys. The example variable names are in [`.env.example`](.env.example).
 
+## Public demo
+
+GitHub Pages can publish the static interface for trying its local demo mode. The demo uses clearly labeled sample responses and saves demo chats only in the current browser. GitHub Pages does not run the protected `/api/chat` function, so real AI and accounts require the Vercel setup above.
+
 ## Development
 
 - `npm test` runs the API handler tests with Node's built-in test runner.
