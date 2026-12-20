@@ -1,2 +1,5 @@
-# nexora-ai
-NEXORA.AI - an AI chat assistant website
+# NEXORA.AI
+
+NEXORA.AI is an AI chat assistant interface.
+
+**CEO & Founder: Ms. Shreya Kumar**
